@@ -1,0 +1,5 @@
+{
+  "name": "Glass Memory Tank",
+  "description": "A 3D immersive picture diary where memories float in a glass tank. Features Gemini-powered image analysis to automatically write poetic diary entries.",
+  "requestFramePermissions": []
+}
